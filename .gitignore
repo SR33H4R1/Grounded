@@ -1,0 +1,15 @@
+.venv/
+.testvenv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.idea/
+logs/
+*.log
+*.mp4
+
+# Generated at runtime by /ingest (not committed)
+data/raw/
+data/processed/

@@ -1,0 +1,19 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # OpenAI:  EKA_LLM_BASE_URL=https://api.openai.com/v1  EKA_API_KEY=sk-...
+      #          EKA_EMBEDDING_MODEL=text-embedding-3-small  EKA_CHAT_MODEL=gpt-4o-mini
+      # Local Ollama:  EKA_OLLAMA_HOST=http://host.docker.internal:11434
+      EKA_LLM_BASE_URL: ${EKA_LLM_BASE_URL:-}
+      EKA_API_KEY: ${EKA_API_KEY:-ollama}
+      EKA_EMBEDDING_MODEL: ${EKA_EMBEDDING_MODEL:-nomic-embed-text}
+      EKA_CHAT_MODEL: ${EKA_CHAT_MODEL:-llama3.1:8b}
+      EKA_OLLAMA_HOST: ${EKA_OLLAMA_HOST:-http://host.docker.internal:11434}
+    volumes:
+      - eka_data:/app/data/processed
+
+volumes:
+  eka_data:

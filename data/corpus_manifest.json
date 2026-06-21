@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fastapi-readme",
+    "title": "FastAPI README",
+    "url": "https://raw.githubusercontent.com/fastapi/fastapi/master/README.md",
+    "filename": "fastapi-readme.md",
+    "minimum_role": "public"
+  },
+  {
+    "id": "fastapi-index",
+    "title": "FastAPI Documentation Index",
+    "url": "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/index.md",
+    "filename": "fastapi-index.md",
+    "minimum_role": "public"
+  },
+  {
+    "id": "fastapi-first-steps",
+    "title": "FastAPI First Steps",
+    "url": "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/first-steps.md",
+    "filename": "fastapi-first-steps.md",
+    "minimum_role": "public"
+  },
+  {
+    "id": "fastapi-path-params",
+    "title": "FastAPI Path Parameters",
+    "url": "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/path-params.md",
+    "filename": "fastapi-path-params.md",
+    "minimum_role": "public"
+  },
+  {
+    "id": "fastapi-query-params",
+    "title": "FastAPI Query Parameters",
+    "url": "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/query-params.md",
+    "filename": "fastapi-query-params.md",
+    "minimum_role": "public"
+  },
+  {
+    "id": "fastapi-body",
+    "title": "FastAPI Request Body",
+    "url": "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/body.md",
+    "filename": "fastapi-body.md",
+    "minimum_role": "public"
+  },
+  {
+    "id": "fastapi-handling-errors",
+    "title": "FastAPI Handling Errors",
+    "url": "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/handling-errors.md",
+    "filename": "fastapi-handling-errors.md",
+    "minimum_role": "public"
+  },
+  {
+    "id": "fastapi-security",
+    "title": "FastAPI Security First Steps",
+    "url": "https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/security/first-steps.md",
+    "filename": "fastapi-security-first-steps.md",
+    "minimum_role": "internal"
+  },
+  {
+    "id": "pydantic-models",
+    "title": "Pydantic Models",
+    "url": "https://raw.githubusercontent.com/pydantic/pydantic/main/docs/concepts/models.md",
+    "filename": "pydantic-models.md",
+    "minimum_role": "public"
+  },
+  {
+    "id": "pydantic-fields",
+    "title": "Pydantic Fields",
+    "url": "https://raw.githubusercontent.com/pydantic/pydantic/main/docs/concepts/fields.md",
+    "filename": "pydantic-fields.md",
+    "minimum_role": "public"
+  },
+  {
+    "id": "pydantic-validators",
+    "title": "Pydantic Validators",
+    "url": "https://raw.githubusercontent.com/pydantic/pydantic/main/docs/concepts/validators.md",
+    "filename": "pydantic-validators.md",
+    "minimum_role": "internal"
+  },
+  {
+    "id": "pydantic-settings-index",
+    "title": "Pydantic Settings Overview",
+    "url": "https://raw.githubusercontent.com/pydantic/pydantic-settings/main/docs/index.md",
+    "filename": "pydantic-settings-index.md",
+    "minimum_role": "internal"
+  }
+]
